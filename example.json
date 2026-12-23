@@ -1,0 +1,8 @@
+{
+  "face": 100,
+  "coupon_rate": 0.05,
+  "remaining_payments": 10,
+  "payments_per_year": 2,
+  "annual_yield": 0.06,
+  "observed_price": 95.73
+}
